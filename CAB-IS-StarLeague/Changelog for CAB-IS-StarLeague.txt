@@ -2,6 +2,10 @@ Changelog for CAB-IS-StarLeague
 
 -----------------------------------------------------
 
+2.5
+
+Moved the Excalibur, Kyudo, Mercury, Shogun, Sling, and Striker to CAB-3025
+
 2.4
 
 Added the Atlas II

@@ -25,15 +25,10 @@ Models:
 Champion LAM
 Jackrabbit
 Rampage
-Sling
-Shogun
-Kyudo
 Stinger LAM v2
 Wasp LAM v2
-Striker (Mech)
 Bigfoot
 Tomahawk
-Mercury
 Mercury 331st
 
 Piranha Games, Inc.
@@ -78,10 +73,6 @@ Momma Leli and Transient74
 Models:
 Koschei
 
-
-AshTree and Transient74
-Models:
-Excalibur
 
 FrostRaptor and Transient
 Models:
